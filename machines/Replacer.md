@@ -14,8 +14,11 @@
 # Tips
 
 * You can't add any enchantment to this block.
+* You can **duplicate any blocks** even if the block is bedrock or diamond block. This is why this block is disabled by default.
 * There are many blocks you can't use as replacement.
   * Blocks with no item. (Air, Piston Extension, Portal)
   * Blocks whose material is Material.CIRCUIT. (Torch, Repeater, Ladder)
   * Fluid block. (Water, Lava, Oil)
+
+**I don't care if you have Minecraft crash and the world is no longer loaded by using Replacer and trying to place unusual block.**
 
