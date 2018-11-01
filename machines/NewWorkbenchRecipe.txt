@@ -1,0 +1,8 @@
+NBTTagCompound tag = new NBTTagCompound();
+NBTTagList list = new NBTTagList();
+list.appendTag(new ItemStack(Items.DIAMOND).writeToNBT(new NBTTagCompound()));
+list.appendTag(new ItemStack(Items.GOLD_INGOT, 2).writeToNBT(new NBTTagCompound()));
+list.appendTag(new ItemStack(Items.IRON_INGOT, 10).writeToNBT(new NBTTagCompound()));
+tag.setTag("IMC_AddRecipe", list);
+tag.setInteger("energy", 2000);
+FMLInterModComms.sendMessage("quarryplus", "IMC_AddRecipe", tag);

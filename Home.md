@@ -1,1 +1,54 @@
-# QuarryPlus
+Welcome to the Additional Enchanted Miner(QuarryPlus) wiki!
+This mod is the ported version of [QuarryPlus 1.7.10](https://github.com/yogpstop/QuarryPlus).
+
+This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://minecraft.curseforge.com/projects/additional-enchanted-miner).
+
+**You can get ALL RECIPES on JEI.**
+
+**Menu**
+--
+* [MarkerPlus](MarkerPlus)
+* [QuarryPlus](QuarryPlus)
+* [PumpPlus](PumpPlus)
+* [StatusChacker](StatusChacker)
+* [EnchantMover](EnchantMover)
+* [Spanwer Controller](SpawnerController)
+* [Configuration](Config)
+* [WorkbenchPlus](WorkbenchPlus)
+* [BreakerPlus](BreakerPlus)
+* [PlacerPlus](PlacerPlus)
+* [LaserPlus](LaserPlus)
+* [ChunkDestroyer](ChunkDestroyer)
+* [AdvancedPump](AdvancedPump)
+* [Experience Pump for Quarry](ExpPump)
+* [Book EnchantMover](BookEnchantMover)
+* [Solid Fuel Quarry](SolidQuarry)
+* [Quarry Replacer](Replacer)
+* [ListEditor](ListEditor)
+* [LiquidSelector](LiquidSelector)
+* [MagicMirror](MagicMirror)
+
+日本語の説明はこちら
+
+* [MarkerPlus(改良型ランドマーク)](J_MarkerPlus)
+* [QuarryPlus(改良型露天採掘機)](J_QuarryPlus)
+* [PumpPlus(改良型ポンプ)](J_PumpPlus)
+* [StatusChacker(状態確認用具)](J_StatusChacker)
+* [EnchantMover(エンチャント移動機)](J_EnchantMover)
+* [Spanwer Controller(モンスタースポナー制御装置)](J_SpawnerController)
+* [コンフィグの設定](J_Config)
+* [WorkbenchPlus(改良型作業台)](J_WorkbenchPlus)
+* [BreakerPlus(改良型破壊装置)](J_BreakerPlus)
+* [PlacerPlus(改良型設置装置)](J_PlacerPlus)
+* [LaserPlus(改良型レーザー)](J_LaserPlus)
+* [ChunkDestroyer](J_ChunkDestroyer)
+* [AdvancedPump(自立改良型ポンプ)](J_AdvancedPump)
+* [Experience Pump for Quarry(採掘機用経験値ポンプ)](J_ExpPump)
+* [Book EnchantMover(エンチャント移動機2)](J_BookEnchantMover)
+* [Solid Fuel Quarry(固体燃料採掘機)](J_SolidQuarry)
+* [Quarry Replacer(採掘機用置き換え機)](J_Replacer)
+* [ListEditor(一覧編集用具)](J_ListEditor)
+* [LiquidSelector(液体選択用具)](J_LiquidSelector)
+* [MagicMirror(魔法の鏡)](J_MagicMirror)
+
+If there is any contradiction between what the English language version of the article says and Japanese language version says, then the Japanese language version shall take precedence.
