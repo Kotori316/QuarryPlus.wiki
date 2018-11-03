@@ -15,7 +15,7 @@ You can't get these blocks as item.
 --
 
 0. Change the config entry "DisableChunkDestroyer" to false. Open config with your text editor and restart Minecraft.
-  ![s0](images/advquarry/2018-05-26_10.48.14.png)
+  ![s0](images/advquarry/2018-11-04_00.05.39.png)
 
 1. Place Chunk Destroyer into the world and find yellow line that shows where the machine digs.
   ![s1](images/advquarry/2018-05-26_10.32.14.png)
@@ -37,7 +37,7 @@ You can't get these blocks as item.
 
 ----
 Change "EnableChunkDestroyerFluidHandler" to true to extract fluid from this machine.
-![s7](images/advquarry/2018-05-26_11.34.16.png)
+![s7](images/advquarry/2018-11-04_00.05.07.png)
 Connect pipes that can pull to move fluid.
 ![s8](images/advquarry/2018-05-26_10.42.43.png)
 
