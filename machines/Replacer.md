@@ -1,4 +1,4 @@
-# Quarry Replacer
+## How to use Quarry Replacer
 
 1. Change config, "DisableReplacer" to false.
      ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/replacer/2018-11-01_10.47.50.png)
@@ -11,7 +11,7 @@
 5. If you don't place on the top of Replacer, dummy block is used as replacement.
     ![2018-11-01_11.05.04](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/replacer/2018-11-01_11.05.04.png)
 
-# Tips
+## Tips
 
 * You can't add any enchantment to this block.
 * You can **duplicate any blocks** even if the block is bedrock or diamond block. This is why this block is disabled by default.
