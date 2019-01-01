@@ -16,7 +16,7 @@ minecraft:red_sandstone.
 --
 
 0. Configの"DisableChunkDestroyer"をfalseにします。GUIからは変更できず、メモ帳などでのみ変更可能です
-  ![s0](images/advquarry/2018-05-26_10.48.14.png)
+  ![s0](images/advquarry/2018-11-04_00.05.39.png)
 
 1. Chunk Destroyerを設置します。採掘範囲を示す黄色い線が表示されます。
   ![s1](images/advquarry/2018-05-26_10.32.14.png)
@@ -38,7 +38,7 @@ minecraft:red_sandstone.
 
 ----
 Configの"EnableChunkDestroyerFluidHandler"をtrueに変更することで液体を搬出することができます。
-![s7](images/advquarry/2018-05-26_11.34.16.png)
+![s7](images/advquarry/2018-11-04_00.05.07.png)
 自動搬出できるパイプをつなげてください。(BCのパイプ+エンジンなど)
 ![s8](images/advquarry/2018-05-26_10.42.43.png)
 

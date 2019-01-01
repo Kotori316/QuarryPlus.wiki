@@ -13,6 +13,8 @@
 * [AdvancedPump](AdvancedPump)
 * [Experience Pump for Quarry](ExpPump)
 * [Book EnchantMover](BookEnchantMover)
+* [Solid Fuel Quarry](SolidQuarry)
+* [Quarry Replacer](Replacer)
 
 **Items**
 
