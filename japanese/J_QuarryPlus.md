@@ -45,6 +45,6 @@
 
 * エネルギーを送る前に右クリックしてモードを変えることができます。
 デフォルトではQuarry modeで、岩盤に当たるまで掘り続けます。
-もう1つはFrame modeで設定した範囲内を採掘します。4つのマーカーを使用することで直方体を設定できます。[Frame Modeの詳細](J_Frame_Mode)
+もう1つはFrame modeで設定した範囲内を採掘します。4つのマーカーを使用することで直方体を設定できます。[Frame Modeの詳細](J_FrameMode)
 ![s9](https://user-images.githubusercontent.com/28705167/43817899-edf23814-9b16-11e8-92c2-cf1316c5541c.png)
 ![s10](https://user-images.githubusercontent.com/28705167/43817925-141a7bb4-9b17-11e8-9d11-771cf81fd52f.png)
