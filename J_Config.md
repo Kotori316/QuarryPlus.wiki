@@ -50,7 +50,7 @@ PlumPlusが水流や溶岩流を除去するようになります。液体流が
 このリストにあるエンティティはSpawner ControllerのGUIに表示されなくなります。
 
 * UseHardCodedRecipe Boolean = true
-TrueでWorkbenchRecipeのデフォルトのレシピを有効にします。Falseでデフォルトのレシピが無効化されるため自分で作成したレシピのみを使用することができます。[ここ](JsonRecipe)も参照。
+TrueでWorkbenchRecipeのデフォルトのレシピを有効にします。Falseでデフォルトのレシピが無効化されるため自分で作成したレシピのみを使用することができます。[ここ](J_JsonRecipe)も参照。
 
 * PowerSetting  
 [See here for more detail](http://mcmods.yogpc.com/ja_JP/qp/Readme.html). 機械が消費するエネルギーの量を決定します。
