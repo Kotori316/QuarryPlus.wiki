@@ -1,6 +1,8 @@
 Config entries
 --
 
+1.0.0からConfigファイルは`config/quarryplus`に移動しました。
+
 **(EntryName) (Type) = (Default value)**
 
 * DEBUG Boolean = false  
@@ -9,11 +11,20 @@ Config entries
 * DisableFrameChainBreak Boolean = false  
 フレームが連鎖的に破壊されないようにします。 `java.lang.StackOverflowError`でQuarryなどがクラッシュした時に一時的に無効にできます。
 
-* EnableChunkDestroyerFluidHandler Boolean = false  
+* DisableRendering Boolean = false
+機械のレンダリングをしないようにします。QuarryPlusのドリルやLaserPlusのレーザーが表示されなくなります。QuarryPlusの毎tickのパケット送信もなくなるので負荷が軽減されます。
+
+* DisableDungeonRoot Boolean = false
+廃坑や要塞に設置されるチェストから[魔法の鏡](J_MagicMirror)が出ないようになります。
+
+* EnableChunkDestroyerFluidHandler Boolean = true
 ChunkDestroyerで回収した液体を取り出せるようになります。 falseでは回収した液体を内部に保持しません。
 
 * NoEnergy Boolean = false  
 すべての機械がエネルギーなしで動作するようになります。簡単な動作確認に便利です。置いた瞬間動作が始まるので注意。
+
+* NewRecipeDifficulty Int = 2, requires 0 < this
+[WorkbenchPlus](J_WorkbenchPlus)でアイテムを作成する際の材料の量を変更します。
 
 * PlacerOnlyPlaceFront Boolean = true  
 PlacerPlusが正面だけにブロックを置くようになります。falseにすると６方向全てにブロックを置きます。ブロックの向きとは一体何だったのか。
@@ -24,9 +35,6 @@ AdvancedPumpが設置されてすぐ動作を開始するようになります�
 * ~~RecipeDifficulty Double = 2.0, requires 0 < this  
 [WorkbenchPlus](J_WorkbenchPlus)でアイテムを作成する際の材料の量を変更します。この値が大きければたくさんのアイテムが要求され、ネザースターなんかも必要に。バランス調整にお使いください。~~  
 **この項目が使われることはありません。**
-
-* NewRecipeDifficulty Int = 2, requires 0 < this  
-[WorkbenchPlus](J_WorkbenchPlus)でアイテムを作成する際の材料の量を変更します。
 
 * RemoveBedrock Boolean = false  
 ChunkDestroyerが岩盤整地をするようになります。せっかく大穴開けたのに下がデコボコでは使いにくいので。さらに、BreakerPlusが本来破壊できない岩盤などのブロックを破壊できるようになります。
@@ -41,6 +49,9 @@ PlumPlusが水流や溶岩流を除去するようになります。液体流が
 \>  
 このリストにあるエンティティはSpawner ControllerのGUIに表示されなくなります。
 
+* UseHardCodedRecipe Boolean = true
+TrueでWorkbenchRecipeのデフォルトのレシピを有効にします。Falseでデフォルトのレシピが無効化されるため自分で作成したレシピのみを使用することができます。[ここ](JsonRecipe)も参照。
+
 * PowerSetting  
 [See here for more detail](http://mcmods.yogpc.com/ja_JP/qp/Readme.html). 機械が消費するエネルギーの量を決定します。
 
@@ -50,3 +61,6 @@ PlumPlusが水流や溶岩流を除去するようになります。液体流が
 Spawner Controllerを無効にします。 [説明はこちら](J_SpawnerController)。 ブロックは削除されませんがレシピがなくなり、機能しなくなります。
     * DisableChunkDestroyer Boolean = false    
 ChunkDestroyerを無効にします。 レシピと機能がなくなります。
+
+* WorkbenchplusReceive Double = 250
+WorkbenchPlusが1tickに受け取ることができるエネルギー量を決定します。単位はMJです。受け入れ量を多くすると十分なエネルギーを送っていれば短い時間でアイテムが作成できます。
