@@ -32,7 +32,7 @@ AdvancedPumpが設置されてすぐ動作を開始するようになります�
 ChunkDestroyerが岩盤整地をするようになります。せっかく大穴開けたのに下がデコボコでは使いにくいので。さらに、BreakerPlusが本来破壊できない岩盤などのブロックを破壊できるようになります。
 
 * RemoveOnlySource Boolean = false  
-PlumPlusが水流や溶岩流を除去するようになります。液体流がなくなるまで時間がかかる液体があり、消えるまでQuarryが動作を停止したままになるためこの仕様に。[See this isuue](https://github.com/Kotori316/QuarryPlus/issues/12). trueではオリジナル版(1.7.10)と同じように動作。
+PlumPlusが水流や溶岩流を除去するようになります。液体流がなくなるまで時間がかかる液体があり、消えるまでQuarryが動作を停止したままになるためこの仕様に。[See this issue](https://github.com/Kotori316/QuarryPlus/issues/12). trueではオリジナル版(1.7.10)と同じように動作。
 
 * SpawnerControllerEntityBlackList Array\[String\] =   
 \<  
@@ -45,7 +45,7 @@ PlumPlusが水流や溶岩流を除去するようになります。液体流が
 [See here for more detail](http://mcmods.yogpc.com/ja_JP/qp/Readme.html). 機械が消費するエネルギーの量を決定します。
 
 * Machines
-個々の機械の有効、無効を設定できます。Trueで無効、Fauseで有効です。
+個々の機械の有効、無効を設定できます。Trueで無効、Falseで有効です。
     * DisableSpawnerController Boolean = false  
 Spawner Controllerを無効にします。 [説明はこちら](J_SpawnerController)。 ブロックは削除されませんがレシピがなくなり、機能しなくなります。
     * DisableChunkDestroyer Boolean = false    

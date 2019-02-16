@@ -40,7 +40,10 @@ This value decides how many items you need to create machines with [WorkbenchPlu
 Set true to allow ChunkDestroyer to remove Bedrock and flatten Y = 1. It also allow BreakerPlus to break unbreakalbe block like bedrock.
 
 * RemoveOnlySource Boolean = false  
-Set false to allow PlumPlus to remove non-source fluid block and quarry doesn't have to wait fluid block disintegrating. [See this isuue](https://github.com/Kotori316/QuarryPlus/issues/12). If true, it works the same as original version(1.7.10).
+Set false to allow PlumPlus to remove non-source fluid block and quarry doesn't have to wait fluid block disintegrating. [See this issue](https://github.com/Kotori316/QuarryPlus/issues/12). If true, it works the same as original version(1.7.10).
+
+* UseHardCodedRecipe Boolean = true
+False to remove all built in recipe and you can use your own recipes only. [See also](JsonRecipe).
 
 * SpawnerControllerEntityBlackList Array\[String\] =   
 \<  
