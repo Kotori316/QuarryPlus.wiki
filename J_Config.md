@@ -62,5 +62,5 @@ Spawner Controllerを無効にします。 [説明はこちら](J_SpawnerControl
     * DisableChunkDestroyer Boolean = false    
 ChunkDestroyerを無効にします。 レシピと機能がなくなります。
 
-* WorkbenchplusReceive Double = 250
+* WorkbenchplusReceive Double = 250  
 WorkbenchPlusが1tickに受け取ることができるエネルギー量を決定します。単位はMJです。受け入れ量を多くすると十分なエネルギーを送っていれば短い時間でアイテムが作成できます。

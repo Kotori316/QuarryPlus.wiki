@@ -70,5 +70,5 @@ Disables [Spawner Controller](SpawnerController).  Recipe and function will be r
     * DisableChunkDestroyer Boolean = false    
 Disables ChunkDestroyer. Recipe and function will be removed. Block won't be removed.
 
-* WorkbenchplusReceive Double = 250
+* WorkbenchplusReceive Double = 250  
 The amount of energy(MJ) WorkbenchPlus can receive in a tick.
