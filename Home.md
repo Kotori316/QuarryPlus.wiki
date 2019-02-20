@@ -16,6 +16,7 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://m
 * [Configuration](Config)
 * [WorkbenchPlus](WorkbenchPlus)
 * [Adding Recipe with Json](JsonRecipe)
+* [Adding Recipe with CraftTweaker](CTRecipe)
 * [BreakerPlus](BreakerPlus)
 * [PlacerPlus](PlacerPlus)
 * [LaserPlus](LaserPlus)

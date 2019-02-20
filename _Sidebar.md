@@ -18,7 +18,7 @@
 
 **Items**
 
-* [StatusChacker](StatusChacker)
+* [StatusChecker](StatusChacker)
 * [ListEditor](ListEditor)
 * [LiquidSelector](LiquidSelector)
 * [MagicMirror](MagicMirror)
@@ -26,4 +26,5 @@
 **Config**
 
 * [Configuration](Config)
-
+* [Adding Recipe with Json](JsonRecipe)
+* [Adding Recipe with CraftTweaker](CTRecipe)
