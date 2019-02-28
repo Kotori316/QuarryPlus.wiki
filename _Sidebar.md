@@ -22,6 +22,7 @@
 * [ListEditor](ListEditor)
 * [LiquidSelector](LiquidSelector)
 * [MagicMirror](MagicMirror)
+* [Quarry Y Setter](YSetter)
 
 **Config**
 
