@@ -1,3 +1,4 @@
+QuarryPlus, MiningwellPlus, ChunkDestroyerにはどの深さまで掘るかを決めるY Levelというパラメータがあります。
 Y Levelを設定するとQuarryはその深さまで採掘します。それより下のブロックは採掘されません。
 
 Y level 12でのスクリーンショット。y=12のブロックが採掘され、y=11のブロックが残っています。
