@@ -4,7 +4,7 @@ Y level 12でのスクリーンショット。y=12のブロックが採掘され
 ![s3](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/ysetter/2019-02-28_10.10.28.png)
 ![s4](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/ysetter/2019-02-28_10.11.08.png)
 
-** How to use **
+**How to use**
 
 1. 機械を右クリックしてGUIを開きます。対象の機械はQuarryPlus, MiningwellPlus, ChunkDestroyerです。
   ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/ysetter/2019-02-28_10.06.27.png)
