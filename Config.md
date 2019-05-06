@@ -1,6 +1,8 @@
 Config entries
 --
 
+From version 1.0.0, config file is moved to `config/quarryplus`.
+
 **(EntryName) (Type) = (Default value)**
 
 All entries can be edited on GUI.
@@ -17,11 +19,20 @@ Set this true to prevent frame from breaking automatically. Useful when quarry c
 * DisableChunkDestroyer Boolean = true  
 Set this true to disable ChunkDestroyer. Recipe and function will be deleted.
 
-* EnableChunkDestroyerFluidHandler Boolean = false  
+* DisableRendering Boolean = false
+Removes renderer for machines. Drill of quarryplus and Laser of LaserPlus will be deleted.
+
+* DisableDungeonRoot Boolean = false
+Disable adding [Magic Mirror](MagicMirror) to loot. You never seen the mirror in chest in dungeon.
+
+* EnableChunkDestroyerFluidHandler Boolean = true
 Set this true to allow this machine to collect fluids it pumped. If false, it removes pumped fluids.
 
 * NoEnergy Boolean = false  
 Set this true not to require energy to work. Machine works as if it is full charged.
+
+* NewRecipeDifficulty Int = 2, requires 0 < this
+This value decides how many items you need to create machines with [WorkbenchPlus](WorkbenchPlus).
 
 * PlacerOnlyPlaceFront Boolean = true  
 Set this true to force PlacerPlus only to place blocks in front of it. Set false to place 6 blocks (Up, Down, North, South, West, East).
@@ -33,14 +44,14 @@ Set this true to allow AdvancedPump to start as soon as it placed into the world
 This value decides how many items needed to create item with [WorkbenchPlus](WorkbenchPlus). More difficulty, more items you need.~~  
 **This entry is no longer used.**
 
-* NewRecipeDifficulty Int = 2, requires 0 < this  
-This value decides how many items you need to create machines with [WorkbenchPlus](WorkbenchPlus).
-
 * RemoveBedrock Boolean = false  
 Set true to allow ChunkDestroyer to remove Bedrock and flatten Y = 1. It also allow BreakerPlus to break unbreakalbe block like bedrock.
 
 * RemoveOnlySource Boolean = false  
-Set false to allow PlumPlus to remove non-source fluid block and quarry doesn't have to wait fluid block disintegrating. [See this isuue](https://github.com/Kotori316/QuarryPlus/issues/12). If true, it works the same as original version(1.7.10).
+Set false to allow PlumPlus to remove non-source fluid block and quarry doesn't have to wait fluid block disintegrating. [See this issue](https://github.com/Kotori316/QuarryPlus/issues/12). If true, it works the same as original version(1.7.10).
+
+* UseHardCodedRecipe Boolean = true
+False to remove all built in recipe and you can use your own recipes only. [See also](JsonRecipe).
 
 * SpawnerControllerEntityBlackList Array\[String\] =   
 \<  
@@ -58,3 +69,6 @@ Disables machines.
 Disables [Spawner Controller](SpawnerController).  Recipe and function will be removed. Block won't be removed.
     * DisableChunkDestroyer Boolean = false    
 Disables ChunkDestroyer. Recipe and function will be removed. Block won't be removed.
+
+* WorkbenchplusReceive Double = 250  
+The amount of energy(MJ) WorkbenchPlus can receive in a tick.

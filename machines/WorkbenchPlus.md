@@ -16,9 +16,12 @@
 * Click twice item to create it continuously.
 ![s4](images/workbench/2018-01-10_20.11.12.png)
 
-* You can add and remove recipes with IMC.
+* Right click crafting item to stop working.
+
+* Deprecated. Use Json or CraftTweaker to modify recipe. ~~You can add and remove recipes with IMC~~.
 
 ```java
+// Modify recipe with IMC.
 class ModClass{
     //From 2 Gold ingots and 10 Iron ingots to Diamond 
     public void addRecipe(){
@@ -40,3 +43,5 @@ class ModClass{
     }
 }
 ```
+
+* You can add and remove recipes with Json and CraftTweaker. Just place Json under `config/quarryplus/recipes`.
