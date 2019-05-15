@@ -9,6 +9,7 @@
 4. You can replace blocks.
     ![2018-11-01_11.04.25](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/replacer/2018-11-01_11.04.25.png)
 5. If you don't place on the top of Replacer, dummy block is used as replacement.
+    ![s2](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/replacer/2018-11-01_11.02.48.png)
     ![2018-11-01_11.05.04](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/replacer/2018-11-01_11.05.04.png)
 
 ## Tips
