@@ -1,5 +1,7 @@
 Welcome to the Additional Enchanted Miner(QuarryPlus) wiki!
+
 This mod is the ported version of [QuarryPlus 1.7.10](https://github.com/yogpstop/QuarryPlus).
+
 Aiticles in this page are for Minecraft 1.12.2, 1.11.2, 1.10.2.
 There are functions which are not implemented in 1.13.2 version.
 
