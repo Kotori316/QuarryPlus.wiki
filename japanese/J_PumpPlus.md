@@ -1,5 +1,5 @@
 PumpPlusは[QuarryPlus(改良型露天採掘機)](J_QuarryPlus)かMiningWellPlusの隣に置いたときにのみ動作します。
-この機会は採掘機の範囲内にある液体を回収します。
+この機械は採掘機の範囲内にある液体を回収します。
 
 写真はすべて英語版で撮られたものです。言語を日本語にするとたぶん和訳されていますので適宜読み替えてください。
 
@@ -28,5 +28,5 @@ PumpPlusは[QuarryPlus(改良型露天採掘機)](J_QuarryPlus)かMiningWellPlus
 
 **Tips**
 --
-* [StatusChacker(状態確認用具)](J_StatusChacker)で右クリックすることでエンチャントと回収した液体の種類と量がチャット欄に表示されます。
+* [StatusChacker(状態確認用具)](J_StatusChacker)で右クリックすることで機械のエンチャントと回収した液体の種類や量がチャット欄に表示されます。
 ![sS](images/pump/2018-01-03_15.16.05.png)
