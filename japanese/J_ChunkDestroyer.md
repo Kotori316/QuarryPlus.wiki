@@ -15,7 +15,7 @@ minecraft:red_sandstone.
 **How to use**
 --
 
-0. Configの"DisableChunkDestroyer"をfalseにします。GUIからは変更できず、メモ帳などでのみ変更可能です
+0. Configの"DisableChunkDestroyer"をfalseにします。~~GUIからは変更できず、メモ帳などでのみ変更可能です~~ コンフィグのGUIから変更できます。
   ![s0](images/advquarry/2018-11-04_00.05.39.png)
 
 1. Chunk Destroyerを設置します。採掘範囲を示す黄色い線が表示されます。
