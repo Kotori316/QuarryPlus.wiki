@@ -3,16 +3,17 @@ Welcome to the Additional Enchanted Miner(QuarryPlus) wiki!
 This mod is the ported version of [QuarryPlus 1.7.10](https://github.com/yogpstop/QuarryPlus).
 
 Aiticles in this page are for Minecraft 1.12.2, 1.11.2, 1.10.2.
-There are functions which are not implemented in 1.13.2 version.
+There are functions which are not implemented in 1.13.2 or 1.14.4 version.
 
-This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://minecraft.curseforge.com/projects/additional-enchanted-miner).
+This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner).
 
 **You can get ALL RECIPES on JEI.**
 
 **Menu**
 --
 * [MarkerPlus](MarkerPlus)
-* [QuarryPlus](QuarryPlus)
+* [Old QuarryPlus](QuarryPlus)
+* [New Quarry](NewQuarry)
 * [PumpPlus](PumpPlus)
 * [StatusChecker](StatusChacker)
 * [EnchantMover](EnchantMover)
@@ -39,7 +40,8 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://m
 Minecraft 1.12.2, 1.11.2, 1.10.2用の説明です。1.13.2版ではまだ実装されていないものがあります。
 
 * [MarkerPlus(改良型ランドマーク)](J_MarkerPlus)
-* [QuarryPlus(改良型露天採掘機)](J_QuarryPlus)
+* [Old QuarryPlus(旧版改良型露天採掘機)](J_QuarryPlus)
+* [New Quarry(改良型露天採掘機)](J_NewQuarry)
 * [PumpPlus(改良型ポンプ)](J_PumpPlus)
 * [StatusChecker(状態確認用具)](J_StatusChacker)
 * [EnchantMover(エンチャント移動機)](J_EnchantMover)
