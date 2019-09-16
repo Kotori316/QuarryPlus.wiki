@@ -36,5 +36,5 @@ Torch Module is one of modules, which automatically places torches on dug area.
 
 ### Fuel Module
 
-Fuel Module has 2 types, "Quarry Fuel Module" and "Quarry Creative Energy Module". The former supplies 40 RF/t and creative one $2 \times 10^{9}$ RF/t.
+Fuel Module has 2 types, "Quarry Fuel Module" and "Quarry Creative Energy Module". The former supplies 40 RF/t and creative one 2,000,000,000 RF/t.
 
