@@ -1,6 +1,7 @@
-# How to write Json to add WorkbenchPlus recipe.
+# WorkbenchPlusにレシピを追加するファイルの作り方(1.12.2)
 
-これは一例です。最新の例は毎回の起動時に自動的に`config/quarryplus/defaultrecipes`に作成されます。
+これは一例です。最新の例は毎回の起動時に自動的に`config/quarryplus/defaultrecipes`に作成されます。(1.12.2) 
+1.14.4では作成されないので、[このページ](https://github.com/Kotori316/QuarryPlus/tree/1.14.4/src/main/resources/data/quarryplus/recipes)のファイルを参考にしてください。基本的な構成は変わりませんが、鉱石辞書がタグに変わったりアイテムのデータ値が廃止された影響を受けています。
 ```json
 {
   "id": "quarryplus:nd",
