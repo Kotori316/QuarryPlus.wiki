@@ -1,6 +1,6 @@
-# How to write Json to add WorkbenchPlus recipe.
+# How to write Json to add WorkbenchPlus recipe. (1.12.2)
 
-This is an example. The latest version of example will be created in `config/quarryplus/defaultrecipes` every time you launch Minecraft.
+This is an example. The latest version of example will be created in `config/quarryplus/defaultrecipes` every time you launch Minecraft. The directory will be made in 1.12.2 environment and in newer version files are never made.
 ```json
 {
   "id": "quarryplus:nd",
