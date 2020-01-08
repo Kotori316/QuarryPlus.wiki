@@ -37,7 +37,8 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [MagicMirror](MagicMirror)
 
 日本語の説明はこちら
-Minecraft 1.12.2, 1.11.2, 1.10.2用の説明です。1.13.2版ではまだ実装されていないものがあります。
+Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実装されている機能は異なります。
+レシピはすべてJEIで確認できます。
 
 * [MarkerPlus(改良型ランドマーク)](J_MarkerPlus)
 * [Old QuarryPlus(旧版改良型露天採掘機)](J_QuarryPlus)
@@ -50,9 +51,9 @@ Minecraft 1.12.2, 1.11.2, 1.10.2用の説明です。1.13.2版ではまだ実装
 * [WorkbenchPlus(改良型作業台)](J_WorkbenchPlus)
 * [Jsonでレシピを追加する(1.12.2)](J_JsonRecipe)
 * [Jsonでレシピを追加する(1.14.4)](J_JsonRecipe2)
-* [BreakerPlus(改良型破壊装置)](J_BreakerPlus)
-* [PlacerPlus(改良型設置装置)](J_PlacerPlus)
-* [LaserPlus(改良型レーザー)](J_LaserPlus)
+* [BreakerPlus(改良型破壊装置)](J_BreakerPlus) 1.12.2のみ
+* [PlacerPlus(改良型設置装置)](J_PlacerPlus) 1.12.2のみ
+* [LaserPlus(改良型レーザー)](J_LaserPlus) 1.12.2のみ(BuildCraftの対応待ち)
 * [ChunkDestroyer](J_ChunkDestroyer)
 * [AdvancedPump(自立改良型ポンプ)](J_AdvancedPump)
 * [Experience Pump for Quarry(採掘機用経験値ポンプ)](J_ExpPump)
@@ -62,6 +63,6 @@ Minecraft 1.12.2, 1.11.2, 1.10.2用の説明です。1.13.2版ではまだ実装
 * [ListEditor(一覧編集用具)](J_ListEditor)
 * [LiquidSelector(液体選択用具)](J_LiquidSelector)
 * [Quarry Y Setter(採掘機レベル設定用具)](J_YSetter)
-* [MagicMirror(魔法の鏡)](J_MagicMirror)
+* [MagicMirror(魔法の鏡)](J_MagicMirror) 1.12.2のみ
 
 If there is any contradiction between what the English language version of the article says and Japanese language version says, then the Japanese language version shall take precedence.
