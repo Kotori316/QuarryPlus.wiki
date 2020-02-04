@@ -13,3 +13,7 @@
 3. マーカーを右クリックして範囲を決定しましょう。
 
 ![screenshot2](images/marker/2018-01-03_14.36.01.png)
+
+--
+
+[FlexibleMarker](https://www.curseforge.com/minecraft/mc-mods/flexiblemarker)で別の種類のマーカーを追加できます。
