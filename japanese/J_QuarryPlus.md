@@ -29,7 +29,7 @@
 **Enchantment**
 --
 この機械は以下のエンチャントをすることができます。
-* Efficiency エネルギーの容量を増やす
+* Efficiency エネルギーの容量を増やす -> 結果的に速度が上がります。
 * Unbreaking 使用するエネルギーを減らす
 * Fortune 採掘にFortuneを適用する
 * Silktouch 採掘にSilktouchを適用する
