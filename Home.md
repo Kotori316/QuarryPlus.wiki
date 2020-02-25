@@ -2,8 +2,8 @@ Welcome to the Additional Enchanted Miner(QuarryPlus) wiki!
 
 This mod is the ported version of [QuarryPlus 1.7.10](https://github.com/yogpstop/QuarryPlus).
 
-Aiticles in this page are for Minecraft 1.12.2, 1.11.2, 1.10.2.
-There are functions which are not implemented in 1.13.2 or 1.14.4 version.
+Aiticles in this page are for Minecraft 1.12.2
+There are functions which are not implemented in 1.14.4 or 1.15.2 version.
 
 This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner).
 
@@ -64,5 +64,6 @@ Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実�
 * [LiquidSelector(液体選択用具)](J_LiquidSelector)
 * [Quarry Y Setter(採掘機レベル設定用具)](J_YSetter)
 * [MagicMirror(魔法の鏡)](J_MagicMirror) 1.12.2のみ
+* [Filler(フィラー)](J_Filler) 1.12.2のみ
 
 If there is any contradiction between what the English language version of the article says and Japanese language version says, then the Japanese language version shall take precedence.
