@@ -6,17 +6,17 @@
 ## How to use
 
 1. Configで`DisableFiller`を`false`にしましょう。  
-   ![](images/filler/2020-02-25_23.35.05.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.35.05.png)
 2. 作成しましょう。レシピは以下の写真の通りです。  
-   ![](images/filler/2020-02-25_23.38.36.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.38.36.png)
 3. 設置しましょう。  
-   ![](images/filler/2020-02-25_23.36.46.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.36.46.png)
 4. マーカーで範囲を決めましょう。範囲の大きさには特に制限はありません。  
-   ![](images/filler/2020-02-25_23.37.01.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.37.01.png)
 5. 右クリックでGUIを開き、右上からモードを決めましょう。現在は範囲内をすべて埋める`FillAll`モードと箱状にブロックを設置する`FillBox`モードがあります。  
-   ![](images/filler/2020-02-25_23.37.12.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.37.12.png)
 6. フィラーのインベントリに設置できるアイテムを入れると設置をはじめます。  
-   ![](images/filler/2020-02-25_23.37.46.png)  
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2020-02-25_23.37.46.png)  
    この例では設置するブロックがQuarryPlusのフレーム、`FillBox`モードです。
 
 ## Specifications
