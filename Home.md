@@ -14,6 +14,7 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [MarkerPlus](MarkerPlus)
 * [Old QuarryPlus](QuarryPlus)
 * [New Quarry](NewQuarry)
+* [MiningWell Plus](MiningWellPlus)
 * [PumpPlus](PumpPlus)
 * [StatusChecker](StatusChacker)
 * [EnchantMover](EnchantMover)
@@ -35,6 +36,7 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [LiquidSelector](LiquidSelector)
 * [Quarry Y Setter](YSetter)
 * [MagicMirror](MagicMirror)
+* [Black List for mining machines](BlackList)
 
 日本語の説明はこちら
 Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実装されている機能は異なります。
@@ -43,6 +45,7 @@ Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実�
 * [MarkerPlus(改良型ランドマーク)](J_MarkerPlus)
 * [Old QuarryPlus(旧版改良型露天採掘機)](J_QuarryPlus)
 * [New Quarry(改良型露天採掘機)](J_NewQuarry)
+* [MiningWell Plus(改良型採掘機)](J_MiningWellPlus)
 * [PumpPlus(改良型ポンプ)](J_PumpPlus)
 * [StatusChecker(状態確認用具)](J_StatusChacker)
 * [EnchantMover(エンチャント移動機)](J_EnchantMover)
@@ -65,5 +68,6 @@ Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実�
 * [Quarry Y Setter(採掘機レベル設定用具)](J_YSetter)
 * [MagicMirror(魔法の鏡)](J_MagicMirror) 1.12.2のみ
 * [Filler(フィラー)](J_Filler) 1.12.2のみ
+* [ブラックリスト](J_BlackList)
 
 If there is any contradiction between what the English language version of the article says and Japanese language version says, then the Japanese language version shall take precedence.

@@ -5,4 +5,10 @@ Mined items are held in the internal inventory to send them to adjacent inventor
 This machine can recieve these enchantments.
 * Efficiency to increase max recievable energy
 * Unbreaking to reduce energy
-* Fortune and Silktouch to apply when breking blocks.
+* Fortune or Silktouch to apply when breking blocks.
+
+## How to use
+1. Place machine into the world.  
+    ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/miningwell/2020-03-28_23.01.28.png)
+2. Send energy then machine starts working.  
+    ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/miningwell/2020-03-28_23.01.37.png)

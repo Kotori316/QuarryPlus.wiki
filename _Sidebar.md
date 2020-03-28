@@ -29,3 +29,4 @@
 * [Configuration](Config)
 * [Adding Recipe with Json](JsonRecipe)
 * [Adding Recipe with CraftTweaker](CTRecipe)
+* [Black List for mining machines](BlackList)

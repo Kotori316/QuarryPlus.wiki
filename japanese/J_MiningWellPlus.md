@@ -6,4 +6,10 @@ MiningWellPlusは直下彫りをする機械です。
 この機械は以下のエンチャントをすることができます。
 * Efficiency - 機械の蓄電量を増やします。
 * Unbreaking - 消費電力を下げます。
-* Fortune and Silktouch - エンチャントを適用して採掘します。
+* Fortune か Silktouch - エンチャントを適用して採掘します。
+
+## How to use
+1. ブロックを設置します。  
+    ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/miningwell/2020-03-28_23.01.28.png)
+2. エネルギーを送ると動作を開始します。  
+    ![s1](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/miningwell/2020-03-28_23.01.37.png)
