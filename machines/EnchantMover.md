@@ -38,3 +38,4 @@ Enchantable machine on the right.
 | Spawner Controller | Not available                  | Not available | Not available                 | Not available                                          |
 
 * Unbreaking - Reduce the amount of energy to work.
+* Efficiency - Receive more energy in a tick then the machine **works faster**. Also, quarry works `Efficiency + 1` times in a tick.
