@@ -11,6 +11,8 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 
 **Menu**
 --
+* [Tutorial](QuarryPlus-Tutorials)
+---
 * [MarkerPlus](MarkerPlus)
 * [Old QuarryPlus](QuarryPlus)
 * [New Quarry](NewQuarry)
