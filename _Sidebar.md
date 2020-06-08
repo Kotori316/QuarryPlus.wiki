@@ -1,3 +1,5 @@
+* [Tutorial](QuarryPlus-Tutorials)
+
 **Machines**
 
 * [QuarryPlus](QuarryPlus)
