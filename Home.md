@@ -44,6 +44,8 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実装されている機能は異なります。
 レシピはすべてJEIで確認できます。
 
+* [チュートリアル](J_QuarryPlus-Tutorials)
+---
 * [MarkerPlus(改良型ランドマーク)](J_MarkerPlus)
 * [Old QuarryPlus(旧版改良型露天採掘機)](J_QuarryPlus)
 * [New Quarry(改良型露天採掘機)](J_NewQuarry)
