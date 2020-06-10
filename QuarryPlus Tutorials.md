@@ -35,4 +35,4 @@ Other machines can also be enchanted. You can see all enchantable machines in JE
 
 Do you want to make a 1 chunk hole in 15 second? The ChunkDestroyer will allow you to do. The tile is disabled by default so you need to change `common.machines.ChunkDestroyer` in config to `false`. The quarry has own GUI to select area based on chunks and shows you where to dig.
 ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/advquarry/2018-05-26_10.33.07.png)
-Enchant with Efficiency V, Unbreaking III and the quarry will work with its top speed.
+Enchant with Efficiency V, Unbreaking III and the quarry will work with its top speed. You can add modules by putting into slots in GUI(click "modules" in area selecting GUI). The machine doesn't accept Pump Module because ChunkDestroyer removes fluids by default.
