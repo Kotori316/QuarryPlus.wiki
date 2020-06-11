@@ -24,12 +24,12 @@ Quarryの稼働中に液体ブロック(水や溶岩)が残ったままになっ
 
 ## 4 QuarryPlusを速くする
 
-機械にエンチャントしましょう。 2 machines, "EnchantMover" and "Book EnchantMover", can move enchantments from items to machines. EnchantMover moves from Diamond tools and BookMover from Enchanted Books. 
+機械にエンチャントしましょう。 EnchantMoverやBook EnchantMoverでアイテムからエンチャントを移すことができます。EnchantMoverはダイアモンドのツール類から，BookMoverはエンチャント本から移します。
 ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/mover/2018-01-10_20.04.42.png)
 
-QuarryPlus can be enchanted and machine digs blocks with the enchantment. You can get Diamond Ore with Silktouch or many Diamonds with Fortune. The Efficiency makes the work faster. The Unbreaking will reduce energy quarry consumes. Efficiency V, Unbreaking III, Fortune III QuarryPlus will give you a large amount of resources and a big hole in the world.
+QuarryPlusはエンチャントすることができ，採掘にエンチャントの効果が適用されます。Diamond OreをSilktouchで入手したり，ダイアモンドをFortuneで増やせます。Efficiencyは動作速度を上昇させます。Unbreakingは稼働に必要なエネルギーを減少させます。Efficiency V, Unbreaking III, Fortune IIIのQuarryPlusは大量の資源を回収してくれます。そして大きな穴を残します。
 
-Other machines can also be enchanted. You can see all enchantable machines in JEI, the page of EnchantMover. In general, Efficiency makes the work faster. Unbreaking reduces the energy machine requires. 
+ほかの機械もエンチャントできます。JEIのEnchantMoverのページでエンチャントできる機械を確認できます。一般的に，Efficiencyは動作速度を上げ，Unbreakingは必要なエネルギーを少なくします。
 
 ## 5 最速なQuarry
 
