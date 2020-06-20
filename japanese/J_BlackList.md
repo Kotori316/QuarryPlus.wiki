@@ -23,7 +23,8 @@ Jsonファイルはオブジェクトの配列であるか、1つのオブジェ
 | `quarryplus:blacklist_modid` | modで追加されるすべてのブロック | `modID`: そのModのid |
 | `quarryplus:blacklist_ores`  | すべての鉱石            | なし                           |
 | `quarryplus:blacklist_tag`   | (1.15.2のみ) タグに含まれるブロック | `tag`: タグの名前              |
-
+| `quarryplus:blacklist_vannila` | (1.15.2 only) パラメータが指し示すブロック | `block_predicate`: 下記参照 |
+| `quarryplus:blacklist_fluid`   | (1.15.2 only) すべての液体                              | なし                                      |
 ## 例
 
 ```json
@@ -50,3 +51,19 @@ Jsonファイルはオブジェクトの配列であるか、1つのオブジェ
 
 ```
 
+## `quarryplus:blacklist_vannila`
+名前やタグで指定したブラックリストはブロックの状態(向きなど)を無視します。`quarryplus:blacklist_vannila`では状態も含めて指定できます。
+```json
+{
+  "id": "quarryplus:blacklist_vanilla",
+  "block_predicate": "minecraft:grass_block[snowy=false]"
+}
+```
+This is an entry for green grass block, not for white-snowy grass block. The block_predicate is the same one you can use in "setblock" command. One more example. Run `setblock ~ ~ ~ minecraft:acacia_log[axis=z] ` to check which block this entry pointing.
+
+```json
+{
+  "id": "quarryplus:blacklist_vanilla",
+  "block_predicate": "minecraft:acacia_log[axis=z]"
+}
+```
