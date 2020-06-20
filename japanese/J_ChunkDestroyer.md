@@ -37,7 +37,7 @@ minecraft:red_sandstone.
     ![s6](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/advquarry/2018-05-26_10.37.54.png)
 
 ----
-自動搬出できるパイプをつなげてください。(BCのパイプ+エンジンなど)
+自動搬出できるパイプをつなげると液体を搬出できます。(BCのパイプ+エンジンなど)
 ![s8](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/advquarry/2018-05-26_10.42.43.png)
 
 **Enchantment**

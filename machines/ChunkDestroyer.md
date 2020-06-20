@@ -14,7 +14,7 @@ You can't get these blocks as item.
 **How to use**
 --
 
-0. Change the config entry "ChunkDestroyer" to false. Open config with your text editor and restart Minecraft.
+0. Change the config entry "ChunkDestroyer" to false. Open config with your text editor and restart Minecraft.  
     ![s0](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/advquarry/config_enable.png)
 
 1. Place Chunk Destroyer into the world and find yellow line that shows where the machine digs.
