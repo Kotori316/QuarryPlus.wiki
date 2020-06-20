@@ -1,3 +1,5 @@
+# 1.12.2
+
 **How to use**
 --
 
@@ -25,3 +27,11 @@
 ![s6](images/placer/2018-02-06_15.07.14.png)
 
 * This block is not enchantable.
+
+# 1.15.2
+This block will place block when RS signal turned to Active and break block when RS turned to Inactive.
+
+Right click with Redstone Torch to change modes.
+* PLUSE
+* PLUSE PLACE ONLY
+* PLUSE BREAK ONLY
