@@ -1,10 +1,10 @@
 Config entries
 --
 
-1.0.0からConfigファイルは`config/quarryplus`に移動しました。
+1.12.2ではConfigファイルは`config/quarryplus/quarryplus.cfg`に保存されます。1.15.2では`config/quarryplus-common.toml`に保存されます。
 
 **(EntryName) (Type) = (Default value)**
-
+# 1.12.2
 * DEBUG Boolean = false  
 デバッグモードを有効にします。 ログに５秒間で使用したエネルギー量を表示するようになります。
 
@@ -64,3 +64,29 @@ ChunkDestroyerを無効にします。 レシピと機能がなくなります�
 
 * WorkbenchplusReceive Double = 250  
 WorkbenchPlusが1tickに受け取ることができるエネルギー量を決定します。単位はMJです。受け入れ量を多くすると十分なエネルギーを送っていれば短い時間でアイテムが作成できます。
+
+# 1.15.2
+* NoEnergy: Boolean = false  
+Trueにするとエネルギーなしで機械が動作します。Falseではエネルギーの供給が必要です。
+* debug: Boolean = false  
+エネルギーの使用状況をログに出します。
+* FastQuarryHeadMove: Boolean = false  
+TrueではQuarryのドリルの動きが速くなります。特に壊せないブロックの通過が速くなります。
+* WorkbenchMaxReceive: Int = 250  
+WorkbenchPlusが1tickに受け取ることができるエネルギー量を決定します。単位はMJです。受け入れ量を多くすると短い時間でアイテムが作成できます。
+* QuarryRangeLimit: Int = -1  
+ChunkDestroyerの採掘範囲に最大値を設定します。単位はブロックです。-1で制限をなくします。
+* DisableFrameChainBreak: Boolean = false  
+* EnableRSControl: Boolean = false  
+Trueではレッドストーン信号を受けているときのみ機械が動作するようになります。
+* RemoveBedrock: Booelan = false  
+"BedrockModule"を入れた機械で岩盤を除去できるようになります。アイテム化させたい場合は以下の`CollectBedrock`もTrueにしてください。
+* CollectBedrock: Booelan = false  
+"BedrockModule"を入れた機械で岩盤を除去，入手できるようになります。かなりのエネルギーを要求します。
+* spawnerBlacklist  
+このリストにあるエンティティはSpawner ControllerのGUIに表示されなくなります。
+* RemoveOnlyFluidSource: Booelan = false
+* PowerSetting  
+機械が消費するエネルギーの設定です。基本的に`BasePower`をいじればよいです。`BasePower`が小さいとエネルギー消費が少なくなります。
+* machines  
+  Trueで機械を無効化できます。

@@ -1,12 +1,11 @@
 Config entries
 --
 
-From version 1.0.0, config file is moved to `config/quarryplus`.
+In 1.12.2 version, config file is saved in `config/quarryplus/quarryplus.cfg`. In 1.15.2 version, saved in `cinfig/quarryplus-common.toml`.
 
 **(EntryName) (Type) = (Default value)**
 
-All entries can be edited on GUI.
-
+# 1.12.2
 * DEBUG Boolean = false  
 Set this true to enable debug mode. Machine logs how much energy it used in 100 ticks (5 seconds).
 
@@ -72,3 +71,31 @@ Disables ChunkDestroyer. Recipe and function will be removed. Block won't be rem
 
 * WorkbenchplusReceive Double = 250  
 The amount of energy(MJ) WorkbenchPlus can receive in a tick.
+
+# 1.15.2
+
+* NoEnergy: Boolean = false  
+If true, machines work without energy. If false, you need to send energy(FE) to start working of machines.
+* debug: Boolean = false  
+Energy usage will be output to log.
+* FastQuarryHeadMove: Boolean = false  
+Allows quarry to move its drill faster. The speed of head moving in air is changed.
+* WorkbenchMaxReceive: Int = 250  
+The maximum amount that WorkbenchPlus can receive in a tick.
+* QuarryRangeLimit: Int = -1  
+Range limit of ChunkDestroyer. The number is "blocks". Set -1 to disable limitation. Set 16 to allow players to move 1x1 chunk.
+* DisableFrameChainBreak: Boolean = false  
+* EnableRSControl: Boolean = false  
+If true, machines works only when the block is rs-powered.
+* RemoveBedrock: Booelan = false  
+Allows quarry to remove bedrock if machine has "BedrockModule".
+* CollectBedrock: Booelan = false  
+Allows quarry to collect Bedrock if machine has "BedrockModule". You need to turn on both `RemoveBedrock` and `CollectBedrock` to get Bedrock.
+* spawnerBlacklist  
+Entity listed on this entry won't be shown on the GUI of Spawner Controller.
+* RemoveOnlyFluidSource: Booelan = false
+* PowerSetting  
+Power setting of each machine. `BasePower` decides base energy requirement of work.
+* machines  
+  Set true to disable the machine.
+
