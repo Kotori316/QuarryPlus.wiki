@@ -39,6 +39,7 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [Quarry Y Setter](YSetter)
 * [MagicMirror](MagicMirror)
 * [Black List for mining machines](BlackList)
+* [Mini Quarry](MiniQuarry)
 
 日本語の説明はこちら
 Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実装されている機能は異なります。
