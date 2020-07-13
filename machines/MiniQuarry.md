@@ -12,7 +12,7 @@ It's useful if you make a factory for such as tree or cobblestone.
 You need axe for woods, shovel for dirt and sand and pickaxe for solid blocks.
 Blocks requiring tools will be removed only if quarry has the tool for the block.  
 ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/mini_quarry/2020-06-19_00.13.33.png)
-4. Send energy and RS signal. Lever or Redstone Torch will be good if you are testing.  
+4. Send energy and RS signal. Lever or Redstone Torch will be good if you are testing. You can stop the machine by sending RS pulse. Machine changes its state when it gets riging of RS.  
 ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/mini_quarry/2020-06-19_00.14.04.png)
 5. The Quarry starts working.
 The top of block will change to yellow.
