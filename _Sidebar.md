@@ -17,6 +17,7 @@
 * [Book EnchantMover](BookEnchantMover)
 * [Solid Fuel Quarry](SolidQuarry)
 * [Quarry Replacer](Replacer)
+* [Mini Quarry](MiniQuarry)
 
 **Items**
 
