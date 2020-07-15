@@ -11,6 +11,9 @@ QuarryPlusなどの採掘機械はブラックリストに登録されたもの�
 | 1.12.2    | `config/quarryplus/blacklist.json`                           |
 | 1.15.2    | `(データパックのid)/quarryplus/blacklist/blacklist.json` in data pack |
 
+データパックの詳細については[公式Wiki](https://minecraft-ja.gamepedia.com/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%91%E3%83%83%E3%82%AF)を参照してください。
+1.16.1では1.15.2と同じ方法が使えます。
+
 Jsonファイルはオブジェクトの配列であるか、1つのオブジェクトである必要があります。(一番下の例を参照)
 各オブジェクトは`id`メンバーが必要で、`id`固有の設定値があります。
 
@@ -59,7 +62,7 @@ Jsonファイルはオブジェクトの配列であるか、1つのオブジェ
   "block_predicate": "minecraft:grass_block[snowy=false]"
 }
 ```
-This is an entry for green grass block, not for white-snowy grass block. The block_predicate is the same one you can use in "setblock" command. One more example. Run `setblock ~ ~ ~ minecraft:acacia_log[axis=z] ` to check which block this entry pointing.
+これは雪をかぶった草ブロックではなく，通常の草ブロックを指定しています。 block_predicateの内容は"setblock"コマンドで指定するものと同じです。もう一つの例を出します。`setblock ~ ~ ~ minecraft:acacia_log[axis=z] `を実行してみましょう。どんなブロックが設置されるでしょうか。
 
 ```json
 {

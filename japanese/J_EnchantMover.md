@@ -19,7 +19,7 @@
 **Tips**
 --
 * スロットに入っていたアイテムはGuiを閉じるとドロップします。
-* Efficiency VをつけるのにEfficiency Vのツールを1本用意するよりEfficiency Iを5本用意したほうがいいです。
+* Efficiency VをつけるのにEfficiency Vのツールを1本用意するより，Efficiency Iを5本用意したほうがいいです。
 
 **Effects**
 --
@@ -39,5 +39,6 @@
 | Marker Plus        | エンチャント不可          | Not available | Not available                 | Not available                                          |
 | Workbench Plus     | エンチャント不可          | Not available | Not available                 | Not available                                          |
 | Spawner Controller | エンチャント不可          | Not available | Not available                 | Not available                                          |
+| Mini Quarry | 速度上昇          | 使用エネルギー減少 | Not available                 | Not available                                          |
 
 * Unbreaking - 1回の作業のエネルギーを減少させる。レベル3で元の25%に。

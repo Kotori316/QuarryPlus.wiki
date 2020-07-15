@@ -9,7 +9,10 @@ The blacklist is loaded from a json file.
 | Minecraft | Json Location                                                |
 | --------- | ------------------------------------------------------------ |
 | 1.12.2    | `config/quarryplus/blacklist.json`                           |
-| 1.15.2    | `(datapack id)/quarryplus/blacklist/blacklist.json` in data pack |
+| 1.15.2    | `(namespace)/quarryplus/blacklist/blacklist.json` in data pack |
+
+See [Official Wiki](https://minecraft.gamepedia.com/Data_Pack) to get more info about data packs.
+In 1.16.1, you can use the same way as 1.15.2.
 
 The json must be an array of objects or a single object. In each object, there must be a string value, `id` and other specific data.
 
@@ -67,6 +70,3 @@ This is an entry for green grass block, not for white-snowy grass block. The blo
   "block_predicate": "minecraft:acacia_log[axis=z]"
 }
 ```
-
-
-
