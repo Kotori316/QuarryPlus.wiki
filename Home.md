@@ -2,8 +2,7 @@ Welcome to the Additional Enchanted Miner(QuarryPlus) wiki!
 
 This mod is the ported version of [QuarryPlus 1.7.10](https://github.com/yogpstop/QuarryPlus).
 
-Aiticles in this page are for Minecraft 1.12.2
-There are functions which are not implemented in 1.14.4 or 1.15.2 version.
+Articles in this page are for Minecraft 1.12.2 or 1.16.4
 
 This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner).
 
@@ -42,7 +41,8 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [Mini Quarry](MiniQuarry)
 
 日本語の説明はこちら
-Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実装されている機能は異なります。
+Minecraft 1.12.2以降の説明です。バージョンによって実装されている機能は異なります。
+大体の機能は1.16.4で使用できますが，1.12.2のみとなっている機能は実装していません。
 レシピはすべてJEIで確認できます。
 
 * [チュートリアル](J_QuarryPlus-Tutorials)
@@ -58,7 +58,7 @@ Minecraft 1.12.2から1.15.1用の説明です。バージョンによって実�
 * [コンフィグの設定](J_Config)
 * [WorkbenchPlus(改良型作業台)](J_WorkbenchPlus)
 * [Jsonでレシピを追加する(1.12.2)](J_JsonRecipe)
-* [Jsonでレシピを追加する(1.14.4)](J_JsonRecipe2)
+* [Jsonでレシピを追加する(1.14.4以降)](J_JsonRecipe2)
 * [BreakerPlus(改良型破壊装置)](J_BreakerPlus) 1.12.2のみ
 * [PlacerPlus(改良型設置装置)](J_PlacerPlus) 1.12.2のみ
 * [LaserPlus(改良型レーザー)](J_LaserPlus) 1.12.2のみ(BuildCraftの対応待ち)
