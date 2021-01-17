@@ -39,6 +39,7 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 * [MagicMirror](MagicMirror)
 * [Black List for mining machines](BlackList)
 * [Mini Quarry](MiniQuarry)
+* [Remote Controller](RemoteController)
 
 日本語の説明はこちら
 Minecraft 1.12.2以降の説明です。バージョンによって実装されている機能は異なります。
