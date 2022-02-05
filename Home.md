@@ -8,9 +8,12 @@ This is a Wiki of Additional Enchanted Miner on [Minecraft CurseForge](https://w
 
 **You can get ALL RECIPES on JEI.**
 
+See [this page](FabricOverview) for description of Fabric version. The content of this page is for Forge version.
+
 **Menu**
 --
 * [Tutorial](QuarryPlus-Tutorials)
+* [Fabric Version](FabricOverview)
 ---
 * [MarkerPlus](MarkerPlus)
 * [Old QuarryPlus](QuarryPlus)
