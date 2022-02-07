@@ -3,14 +3,14 @@ A machine to place blocks in a specific area.
 # How to use
 
 1. Place the machine into the world.  
-   ![](../images/filler/2022-02-07_15.47.29.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.47.29.png)
 2. Put blocks to the inventory. You can open GUI by right click.  
-   ![](../images/filler/2022-02-07_15.56.57.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.56.57.png)
 3. Place a marker to select area. I recommend to use Flex Marker.  
-   ![](../images/filler/2022-02-07_15.57.22.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.22.png)
 4. Push `FillAll` or `FillBox` in GUI to start work.  
-   ![](../images/filler/2022-02-07_15.57.32.png)
-   ![](../images/filler/2022-02-07_15.57.39.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.32.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.39.png)
 
 # Modes
 
@@ -18,11 +18,11 @@ Currently, there are 2 modes of filler work.
 
 ## Fill All
 
-![](../images/filler/2022-02-07_15.58.53.png)
+![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.58.53.png)
 
 ## Fill Box
 
-![](../images/filler/2022-02-07_15.59.50.png)
+![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.59.50.png)
 
 # Tips
 

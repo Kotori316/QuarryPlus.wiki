@@ -36,14 +36,14 @@
 ## How to use
 
 1. フィラーを設置してください。  
-   ![](../images/filler/2022-02-07_15.47.29.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.47.29.png)
 2. 設置したいブロックを入れてください。右クリックでGUIが開きます。  
-   ![](../images/filler/2022-02-07_15.56.57.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.56.57.png)
 3. マーカーを設置して範囲を決めてください。  
-   ![](../images/filler/2022-02-07_15.57.22.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.22.png)
 4. GUIの`FillAll`か`FillBox`を押すと動作を開始します。  
-   ![](../images/filler/2022-02-07_15.57.32.png)
-   ![](../images/filler/2022-02-07_15.57.39.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.32.png)
+   ![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.57.39.png)
 
 # Modes
 
@@ -51,12 +51,12 @@
 
 ## Fill All
 
-![](../images/filler/2022-02-07_15.58.53.png)
+![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.58.53.png)
 範囲内すべてにブロックを設置するモードです。
 
 ## Fill Box
 
-![](../images/filler/2022-02-07_15.59.50.png)
+![](https://raw.githubusercontent.com/wiki/Kotori316/QuarryPlus/images/filler/2022-02-07_15.59.50.png)
 枠を作るようにブロックを設置するモードです。
 
 # Tips
