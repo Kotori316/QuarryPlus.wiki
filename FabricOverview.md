@@ -21,8 +21,8 @@
 # Download
 You can download files from [CurseForge][curse]. Change the "Game Version" in the page to find files for specific Minecraft version. Please make sure that you have downloaded Fabric version of mod. Forge version can't be loaded in Fabric and the client will never tell you.
 
-[![](https://cf.way2muchnoise.eu/versions/additional-enchanted-miner.svg)][curse]
-[![](https://cf.way2muchnoise.eu/full_additional-enchanted-miner_downloads.svg)][curse]
+[![](https://cf.way2muchnoise.eu/versions/282837.svg)][curse]
+[![](https://cf.way2muchnoise.eu/full_282837_downloads.svg)][curse]
 
 [curse]: https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner/files/all
 
