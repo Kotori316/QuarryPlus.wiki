@@ -26,7 +26,7 @@ See [this page](FabricOverview) for description of Fabric version. The content o
 * [Configuration](Config)
 * [WorkbenchPlus](WorkbenchPlus)
 * [Adding Recipe with Json](JsonRecipe)
-* [Adding Recipe with CraftTweaker](CTRecipe)
+* [Adding Recipe with CraftTweaker](CTRecipe) Only for 1.12.2
 * [BreakerPlus](BreakerPlus)
 * [PlacerPlus](PlacerPlus)
 * [LaserPlus](LaserPlus)
@@ -40,9 +40,10 @@ See [this page](FabricOverview) for description of Fabric version. The content o
 * [LiquidSelector](LiquidSelector)
 * [Quarry Y Setter](YSetter)
 * [MagicMirror](MagicMirror)
-* [Black List for mining machines](BlackList)
+* [Black List for mining machines](BlackList) Only for 1.12.2
 * [Mini Quarry](MiniQuarry)
 * [Remote Controller](RemoteController)
+* [Void Module](VoidModule) Since QuarryPlus for 1.19.2
 
 日本語の説明はこちら
 Minecraft 1.12.2以降の説明です。バージョンによって実装されている機能は異なります。
@@ -77,6 +78,7 @@ Minecraft 1.12.2以降の説明です。バージョンによって実装され�
 * [Quarry Y Setter(採掘機レベル設定用具)](J_YSetter)
 * [MagicMirror(魔法の鏡)](J_MagicMirror) 1.12.2のみ
 * [Filler(フィラー)](J_Filler) 1.12.2のみ
-* [ブラックリスト](J_BlackList)
+* [ブラックリスト](J_BlackList) 1.12.2のみ
+* [Void Module](J_VoidModule) 1.19.2版より実装
 
 If there is any contradiction between what the English language version of the article says and Japanese language version says, then the Japanese language version shall take precedence.
