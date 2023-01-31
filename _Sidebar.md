@@ -6,7 +6,7 @@
 * [MarkerPlus](MarkerPlus)
 * [PumpPlus](PumpPlus)
 * [EnchantMover](EnchantMover)
-* [Spanwer Controller](SpawnerController)
+* [Spawner Controller](SpawnerController)
 * [WorkbenchPlus](WorkbenchPlus)
 * [BreakerPlus](BreakerPlus)
 * [PlacerPlus](PlacerPlus)
@@ -26,6 +26,7 @@
 * [LiquidSelector](LiquidSelector)
 * [MagicMirror](MagicMirror)
 * [Quarry Y Setter](YSetter)
+* [Void Module](VoidModule)
 
 **Config**
 
