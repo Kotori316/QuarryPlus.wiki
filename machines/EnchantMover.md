@@ -25,7 +25,8 @@ Enchantable machine on the right.
 | ------------------ | ------------------------------ | ------------- | ----------------------------- | ------------------------------------------------------ |
 | Quarry Plus        | Hold more energy               | Reduce energy | Apply fortune                 | Apply silktouch                                        |
 | Pump Plus          | Not available                  | Reduce energy | No effect                     | Save content on logout                                 |
-| MiningWell Plus    | Hold more energy               | Reduce energy | Apply fortune                 | Apply silktouch                                        |
+| MiningWell Plus(1.16.4)    | Hold more energy               | Reduce energy | Apply fortune                 | Apply silktouch                                        |
+| MiningWell Plus(from 1.17)    | Not available               | Not available | Not available                 | Not available                                        |
 | Breaker Plus       | Not available                  | Not available | Apply fortune                 | Apply silktouch                                        |
 | Laser Plus         | Send more power to table       | Reduce energy | Expand range to search tables | Divide energy foe each table                           |
 | Refinery Plus      | More energy capacity           | Not available | More fluid capacity           | No effect                                              |
